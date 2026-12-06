@@ -89,8 +89,8 @@ SetupWizardIncomplete = false
 
 - `GraphicsBackend = 3` — Vulkan. OpenGL на PowerVR идёт через zink (эмуляция GL
   поверх Vulkan) и теряет кадры.
-- `InternalResolution` — множитель от 512×272. 2 = 3×, 5 = 6×. На 5× игра
-  выглядит отлично, но в меню 19–20 FPS.
+- `InternalResolution` — множитель от 512×272: 2 — умеренно (около 3×), 5 — максимум.
+  На максимуме игра выглядит отлично, а в гонке держатся полные 30 FPS.
 - `MultiSampleLevel = 0` — MSAA обязателен к выключению, иначе артефакты
   (полосы и пунктир) на PowerVR.
 - `AnisotropyLevel = 5` — 16× фильтрация, стоит копейки.
