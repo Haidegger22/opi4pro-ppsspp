@@ -13,6 +13,7 @@ GPU PowerVR B-Series BXM-4-64 (Vulkan 1.3.277).
 - [docs/nfsu-rivals.md](docs/nfsu-rivals.md) — про саму игру: версии, управление, режимы.
 - [docs/performance.md](docs/performance.md) — замеры FPS, что влияет, какие настройки выбирать.
 - [scripts/](scripts/) — готовые скрипты установки и запуска.
+- [docs/usb-gamepad.md](docs/usb-gamepad.md) — USB-геймпад SNES-типа (DragonRise 0079:0006): раскладка кнопок, проверка, работа без маппинга.
 
 ## Коротко
 
